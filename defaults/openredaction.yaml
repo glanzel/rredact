@@ -382,8 +382,7 @@ rules:
   - facebook_id
   - needs-context
   validate: null
-  context_required:
-  - (?i)facebook|fb|profile|meta|user[-_]?id
+  context_required: []
   context_excluded: []
   context_window: 200
   name_pattern: null
@@ -412,8 +411,7 @@ rules:
   - instagram_username
   - needs-context
   validate: null
-  context_required:
-  - (?i)instagram|ig|insta|profile|handle|username|follow
+  context_required: []
   context_excluded: []
   context_window: 200
   name_pattern: null
@@ -442,8 +440,7 @@ rules:
   - tiktok_username
   - needs-context
   validate: null
-  context_required:
-  - (?i)tiktok|tt|video|profile|creator
+  context_required: []
   context_excluded: []
   context_window: 200
   name_pattern: null
@@ -502,8 +499,7 @@ rules:
   - youtube_channel_id
   - needs-context
   validate: null
-  context_required:
-  - (?i)youtube|yt|channel|video|creator|subscriber
+  context_required: []
   context_excluded: []
   context_window: 200
   name_pattern: null
@@ -711,8 +707,7 @@ rules:
   - telegram_user_id
   - needs-context
   validate: null
-  context_required:
-  - (?i)telegram|tg|chat|user[-_]?id|messenger
+  context_required: []
   context_excluded: []
   context_window: 200
   name_pattern: null
@@ -16963,35 +16958,6 @@ rules:
   context_excluded:
   - (?i)\b(company|corporation|inc|llc|ltd|corp|organization|business|enterprise|firm|agency)\b
   - (?i)example|test|sample|demo|fake|placeholder|john\s+doe|jane\s+smith
-  context_window: 200
-  name_pattern: null
-  name_match: search
-  allow_keys: []
-  bare_values: auto
-  min_length: 32
-  min_entropy: 4.0
-  charset: base64
-- id: openredaction-employee-id-2
-  description: Employee ID
-  category: pii
-  severity: medium
-  type: regex
-  pattern: \b(?:EMP|EMPL|EMPLOYEE)[_\s-]?(?:ID|NUM(?:BER)?)?[:\s-]*([A-Z0-9]{4,10})\b
-  flags: i
-  group: null
-  strip_quotes: false
-  placeholder: EMPLOYEE_ID
-  priority: 90
-  enabled: false
-  paths: []
-  exclude_paths: []
-  tags:
-  - openredaction
-  - employee_id
-  - needs-context
-  validate: null
-  context_required: []
-  context_excluded: []
   context_window: 200
   name_pattern: null
   name_match: search
